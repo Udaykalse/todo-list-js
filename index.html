@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> Todo List</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Todo List</h1>
+    <div id="newtask">
+      <input type="text" placeholder="Add a new task..." id="taskInput">
+      <button id="addBtn">ADD</button>
+    </div>
+    <div id="taskControls">
+      <span id="taskCount">0 tasks</span>
+      <button id="clearCompleted">Clear Completed</button>
+    </div>
+    <div id="tasks"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

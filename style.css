@@ -1,0 +1,189 @@
+*,
+*::before,
+*::after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(170deg, #8042ce, #d262ff);
+  font-family: "Poppins", sans-serif;
+  color: #333;
+}
+
+.container {
+  width: 90%;
+  max-width: 500px;
+  position: absolute;
+  transform: translate(-50%, -50%);
+  left: 50%;
+  top: 50%;
+  min-height: 450px;
+  padding: 30px 40px;
+}
+
+.container h1 {
+  color: white;
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+#newtask {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+  display: flex;
+  gap: 10px;
+}
+
+#newtask input {
+  flex: 1;
+  height: 45px;
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+  border: 2px solid #d2d3d4;
+  padding: 12px;
+  color: #111111;
+  font-weight: 500;
+  border-radius: 5px;
+  transition: border 0.3s;
+}
+
+#newtask input:focus {
+  outline: none;
+  border-color: #8042ce;
+}
+
+#newtask button {
+  width: 80px;
+  height: 45px;
+  border-radius: 5px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  background-color: #8042ce;
+  border: none;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#newtask button:hover {
+  background-color: #6a36b0;
+}
+
+#taskControls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+  color: white;
+  font-size: 14px;
+}
+
+#clearCompleted {
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+}
+
+#clearCompleted:hover {
+  text-decoration: underline;
+}
+
+#tasks {
+  background-color: white;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 8px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.task {
+  background-color: #f5f5f5;
+  height: 50px;
+  padding: 5px 10px;
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 5px;
+  transition: all 0.3s;
+}
+
+.task:first-child {
+  margin-top: 0;
+}
+
+.task:hover {
+  background-color: #e9e9e9;
+  transform: translateY(-2px);
+}
+
+.task span {
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  flex: 1;
+  margin-left: 10px;
+}
+
+.task .task-actions {
+  display: flex;
+  gap: 5px;
+}
+
+.task button {
+  height: 35px;
+  width: 35px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  transition: opacity 0.3s;
+}
+
+.task button:hover {
+  opacity: 0.8;
+}
+
+.task .complete-btn {
+  background-color: #4CAF50;
+}
+
+.task .delete-btn {
+  background-color: #f44336;
+}
+
+.completed {
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+@media (max-width: 600px) {
+  .container {
+    width: 95%;
+    padding: 20px;
+  }
+  
+  #newtask {
+    flex-direction: column;
+  }
+  
+  #newtask input {
+    width: 100%;
+  }
+  
+  #newtask button {
+    width: 100%;
+  }
+}
